@@ -71,6 +71,12 @@ button { cursor: pointer; }
   padding: 7px 12px 7px 14px; font-size: 14px; font-weight: 600; color: var(--branco-70);
 }
 .topo-indice svg { width: 18px; height: 18px; }
+.topo-painel {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 4px;
+  color: var(--branco-70); text-decoration: none; font-size: 14px; font-weight: 600; padding: 7px 6px;
+}
+.topo-painel svg { width: 16px; height: 16px; }
+.topo-painel:hover { color: var(--branco); }
 .topo-indice:hover { color: var(--branco); border-color: var(--borda-2); }
 .barra { height: 3px; background: var(--borda-1); }
 .barra span { display: block; height: 100%; width: 0; background: var(--amarelo); transition: width .5s ease; }

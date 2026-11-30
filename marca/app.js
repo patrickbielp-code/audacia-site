@@ -32,6 +32,8 @@
 
   var $ = function (s, el) { return (el || document).querySelector(s); };
   var palco = $('#palco');
+  // aberto pelo painel da plataforma (30/11): mostra o caminho de volta
+  try { if (new URLSearchParams(location.search).get('painel') === '1') $('#voltar-painel').hidden = false; } catch (e) { /* sem URLSearchParams */ }
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
